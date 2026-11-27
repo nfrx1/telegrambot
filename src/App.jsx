@@ -1,9 +1,8 @@
-import './App.css'
+import "./App.css"
+import TelegramArticleEditor from "./TelegramArticleEditor"
 
 function App() {
-  return (
-    <></>
-  )
+  return <TelegramArticleEditor />
 }
 
 export default App
